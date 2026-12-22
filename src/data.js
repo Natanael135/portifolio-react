@@ -78,6 +78,6 @@ export const stack = [
   { grupo: "Back-end", itens: ["Node.js", "Express", "NestJS", "APIs REST", "Autenticação JWT e OTP"] },
   { grupo: "Mobile", itens: ["React Native", "Expo (EAS)", "Publicação na App Store e Google Play", "Compras in-app"] },
   { grupo: "Banco de dados", itens: ["PostgreSQL", "Prisma", "MongoDB", "Mongoose"] },
-  { grupo: "IA e integrações", itens: ["APIs de IA (OpenAI)", "IA no desenvolvimento: ChatGPT, Claude, Gemini e outros", "WhatsApp Business API", "Gateways de pagamento"] },
+  { grupo: "IA e integrações", itens: ["APIs de IA (OpenAI, Anthropic, Gemini etc.)", "WhatsApp Business API", "Gateways de pagamento"] },
   { grupo: "Ferramentas", itens: ["Git e GitHub", "Vitest", "Vercel", "Netlify", "Figma"] },
 ];
