@@ -1,53 +1,46 @@
-# 🚀 Meu Portfólio
+# Portfólio · Natanael Melo
 
-Bem-vindo! Sou Natanael Melo, desenvolvedor Fullstack focado em criar aplicações web modernas, interativas e eficientes.
+Site pessoal de **Natanael Melo**, desenvolvedor full stack júnior (TypeScript, React, Next.js, Node.js e React Native).
 
----
-## 🎨 Estilização
+**No ar:** https://natanaelmelo.netlify.app/
 
-A aplicação utiliza uma paleta de cores suaves e harmoniosas:
-- **Cor principal:** `#2E86AB` (azul petróleo vibrante)
-- **Cor secundária:** `#1B5299` (azul royal mais profundo)
-- **Fundo:** `#fffff` (branco)
-- **Texto:** `#333333` (cinza escuro)
+O site reúne experiência, formação, stack e contato.
 
-*Os componentes são estilizados com `styled-components` seguindo um design system consistente.*
+## Tecnologias
 
----
+- React 19 e Vite 6
+- CSS puro com variáveis, sem biblioteca de UI
+- Ícones em SVG próprios, sem dependências
+- Layout responsivo, navegação por teclado e meta tags para SEO e redes sociais
 
-## 📱 Responsividade
+## Rodando localmente
 
-O layout se adapta a diferentes tamanhos de tela:
-- ➿ Header e Footer com disposição flexível
-- 📋 Layout ajustável independente do tamanho da tela
-- 📲 Botões com tamanho otimizado para mobile
+```bash
+git clone https://github.com/Natanael135/portifolio-react.git
+cd portifolio-react
+npm install
+npm run dev
+```
 
+Outros comandos: `npm run build` gera a versão de produção em `dist/` e `npm run lint` roda o ESLint.
 
-## 🛠️ Tecnologias Utilizadas
+## Estrutura
 
-- React
-- Styled Components
-- Vite
-- React Type Animation
+```
+src/
+  data.js     todo o conteúdo do site (textos, projetos, experiência, stack)
+  App.jsx     seções da página
+  icons.jsx   ícones em SVG
+  index.css   estilos e tema
+public/
+  images/     foto
+  NatanaelMelo-CV.pdf
+```
 
-## 🚀 Como Executar
+Para atualizar o portfólio, basta editar `src/data.js`.
 
-1. **Clone o repositório**
-   ```bash
-   Git clone https://github.com/Natanael135/portifolio-react
-   ```
-2. **Instale as dependências**
-   ```bash
-   npm install
-   ```
-3. **Execute o servidor de desenvolvimento**
-   ```bash
-   npm run dev
-   ```
-4. **Acesse no navegador**
-   ```bash
-   http://localhost:5173
-   ```
+## Contato
 
-## 📄 Licença
-Este projeto está licenciado sob a **Licença MIT** 
+- LinkedIn: https://www.linkedin.com/in/natanaelsmelo/
+- GitHub: https://github.com/Natanael135
+- E-mail: natanaelmelo.dev@gmail.com

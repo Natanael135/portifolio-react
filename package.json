@@ -1,5 +1,5 @@
 {
-  "name": "vite-react-starter",
+  "name": "portfolio-natanael-melo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,12 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "boxicons": "^2.1.4",
-    "gsap": "^3.12.7",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-type-animation": "^3.2.0",
-    "styled-components": "^6.1.15"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.21.0",
